@@ -1,26 +1,26 @@
 
 {
-  "latestVersion": "8.2 BETA",
+  "latestVersion": "8.1 BETA",
   "releaseDate": "2026-12-12",
   "releaseChannel": "beta",
   "forceUpdate": false,
 
   "windows": {
-    "version": "8.2 BETA",
+    "version": "8.1 BETA",
     "fileName": "B&B_DRIVE_Setup.exe",
     "description": "Windows installer for B&B DRIVE 8.1 BETA",
     "downloadUrl": "https://dl.deliverbit.com/dlx/4uXQZrDpnA-b2f6c290351b5f7541960ddb/B%26B_DRIVE_Setup.exe"
   },
 
   "android": {
-    "version": "8.2 BETA",
+    "version": "8.1 BETA",
     "fileName": "B&B_DRIVE.apk",
     "description": "Android APK installer for B&B DRIVE 8.1 BETA",
     "downloadUrl": "https://dl.deliverbit.com/dlx/63BbvcU6xd-d1566e0f787e02297012df00/B%26B_DRIVE.apk"
   },
 
   "changelog": [
-    "B&B DRIVE 8.2 BETA",
+    "B&B DRIVE 8.1 BETA",
     "Improved game update system",
     "Bug fixes and improvements"
   ]
