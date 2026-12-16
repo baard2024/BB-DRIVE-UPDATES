@@ -1,23 +1,26 @@
+
 {
-  "latestVersion": "9.1 BETA",
-  "releaseDate": "2026-12-13",
-  "releaseChannel": "beta",
+  "latestVersion": "1.0.0",
+  "releaseDate": "2026-12-16",
+  "releaseChannel": "stable",
   "forceUpdate": false,
   "windows": {
-    "version": "9.1 BETA",
+    "version": "1.0.0",
     "fileName": "B&B_DRIVE_Setup.exe",
-    "description": "Windows installer for B&B DRIVE 9.1 BETA",
-    "downloadUrl": "https://dl.deliverbit.com/dlx/aStAv82dQc-2e0ce0d9a3c749f2984fad31/B%26B_DRIVE_Setup.exe"
+    "description": "Windows installer for B&B DRIVE 1.0.0",
+    "downloadUrl": "https://dl.deliverbit.com/dlx/kUDZBSQrvX-33d354f28eabe07ccf45bc2d/B%26B_DRIVE_Setup.exe"
   },
   "android": {
-    "version": "9.1 BETA",
+    "version": "1.0.0",
     "fileName": "B&B_DRIVE.apk",
-    "description": "Android APK for B&B DRIVE 9.1 BETA",
-    "downloadUrl": "https://dl.deliverbit.com/dlx/4mDJMqsMYg-f71a28bf3e0fc5e6bbff3574/B%26B_DRIVE.apk"
+    "description": "Android APK for B&B DRIVE 1.0.0",
+    "downloadUrl": "https://dl.deliverbit.com/dlx/KkfZ8tmQGf-b372d0d3bc80b61730b233be/B%26B_DRIVE.apk"
   },
   "changelog": [
-    "B&B DRIVE 9.1 BETA",
-    "Improved game update system",
-    "Bug fixes and improvements"
+    "B&B DRIVE 1.0.0 - First Stable Release",
+    "Improved performance and visual quality",
+    "Enhanced Smart Traffic AI",
+    "Improved vehicle handling and gameplay systems",
+    "Bug fixes and stability improvements"
   ]
 }
